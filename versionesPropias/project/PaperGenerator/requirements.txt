@@ -1,0 +1,15 @@
+langchain-groq
+langchain-community
+langchain-tavily
+langchain-core
+langchain-text-splitters
+langgraph
+faiss-cpu
+sentence-transformers
+gradio
+python-dotenv
+pydantic
+arxiv
+pypdf
+pymupdf
+wikipedia

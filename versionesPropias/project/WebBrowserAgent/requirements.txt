@@ -1,0 +1,12 @@
+langchain-groq
+langchain-core
+langchain-text-splitters
+langgraph
+faiss-cpu
+sentence-transformers
+gradio
+python-dotenv
+pydantic
+playwright
+nest-asyncio
+numpy

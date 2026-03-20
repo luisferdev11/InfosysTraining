@@ -1,0 +1,50 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables / secrets
+.env
+
+# IDE / editor
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Claude Code settings
+.claude/
+
+# Binary / generated artifacts
+*.bin
+*.so
+*.dylib
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Extracted / generated data
+extracted_frames/
+conversations/
+
+# Large model files
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Node
+node_modules/
